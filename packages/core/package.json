@@ -1,0 +1,46 @@
+{
+  "name": "rag-sentinel",
+  "version": "0.1.0",
+  "description": "Permission-aware retrieval for RAG on Postgres + pgvector — enforce row-level access and sensitivity labels at query time, not after.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./langchain": "./dist/adapters/langchain.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "rag",
+    "rbac",
+    "pgvector",
+    "postgres",
+    "row-level-security",
+    "llm",
+    "retrieval",
+    "access-control"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run test:unit",
+    "test:unit": "tsx --test test/unit/**/*.test.ts",
+    "test:integration": "tsx --test test/integration/**/*.test.ts"
+  },
+  "peerDependencies": {
+    "pg": ">=8"
+  },
+  "peerDependenciesMeta": {
+    "pg": {
+      "optional": false
+    }
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.10",
+    "pg": "^8.13.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

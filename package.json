@@ -1,0 +1,26 @@
+{
+  "name": "rag-sentinel-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w packages/core",
+    "test": "npm run test -w packages/core",
+    "test:integration": "npm run test:integration -w packages/core",
+    "lint": "eslint .",
+    "typecheck": "tsc -p packages/core/tsconfig.json --noEmit",
+    "db:up": "docker compose -f docker/docker-compose.yml up -d",
+    "db:down": "docker compose -f docker/docker-compose.yml down -v",
+    "demo:dev": "npm run dev -w apps/demo"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "eslint": "^9.17.0",
+    "typescript-eslint": "^8.18.1"
+  }
+}
