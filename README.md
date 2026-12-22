@@ -4,7 +4,7 @@ Permission-aware retrieval for RAG on **Postgres + pgvector**. Enforce row-level
 access and sensitivity labels at query time — not with a filter bolted on after
 the LLM already has the context.
 
-[![CI](https://github.com/aliburhandev/rag-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/aliburhandev/rag-sentinel/actions/workflows/ci.yml)
+[![CI](https://github.com/Ali-Burhan/rag-sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/Ali-Burhan/rag-sentinel/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## The problem
